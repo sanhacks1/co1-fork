@@ -1,0 +1,7 @@
+name: gate
+on: pull_request_target
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - run: test "${{ github.event.pull_request.user.login }}" = sanhacks3
