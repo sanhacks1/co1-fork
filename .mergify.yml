@@ -1,5 +1,6 @@
 merge_protections_settings:
-  auto_merge_conditions: true
+  auto_merge_conditions:
+    - base = main
 merge_protections:
   - name: ci
     if:
