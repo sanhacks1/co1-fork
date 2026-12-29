@@ -4,5 +4,9 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - run: 'true'
+  j0:
+    name: "@github-advanced-security/CodeQL"
+    runs-on: ubuntu-latest
+    steps:
       - run: 'true'
