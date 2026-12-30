@@ -1,1 +1,3 @@
-﻿* @sanhacks3
+# code owners
+/docs/ @sanhacks3
+/src/ @sanhacks3
