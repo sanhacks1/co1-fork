@@ -3,11 +3,6 @@ merge_protections_settings:
 merge_protections:
   - name: ci
     if:
-      - base = main
+      - base ~= ^(main|control-)
     success_conditions:
-      - check-success = test
-queue_rules:
-  - name: default
-    merge_method: merge
-    queue_conditions:
       - check-success = test
