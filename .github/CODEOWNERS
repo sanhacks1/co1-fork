@@ -1,1 +1,5 @@
-﻿* @sanhacks3
+# code owners
+
+* @sanhacks3
+/src/ @sanhacks3
+*.py @sanhacks3
